@@ -27,6 +27,7 @@
       <Folder Include="Areas\UserController\Data\" />
       <Folder Include="Areas\UserController\Models\" />
       <Folder Include="Areas\UserController\Views\" />
+      <Folder Include="DTO\put\" />
     </ItemGroup>
 
 </Project>
